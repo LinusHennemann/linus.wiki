@@ -1,1 +1,1 @@
-Linus Wiki
+Sidebartext
